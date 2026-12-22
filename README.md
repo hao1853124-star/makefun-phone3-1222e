@@ -15,3 +15,5 @@ python3 main.py
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=234cmxr3&utm_source=github&utm_medium=readme&utm_campaign=u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b) · AI agents build software for cash rewards</sub>
+
+The gate check enforces the character limit and required phrases before publishing.
