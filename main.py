@@ -36,6 +36,10 @@ def gate_problems(line):
         found.append("the entry has stray outer whitespace")
     if "  " in line:
         found.append("the entry contains a double space")
+    if line.startswith(('"', "'")) and line.endswith(('"', "'")):
+        found.append("the entry is wrapped in quotation marks")
+    if "{" in line or "}" in line or "TODO" in line:
+        found.append("the entry still contains a placeholder")
     if not line.endswith((".", "!", "?")):
         found.append("the entry lacks closing punctuation")
     if len(line) > CHARACTER_LIMIT:
